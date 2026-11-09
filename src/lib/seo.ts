@@ -1,0 +1,20 @@
+import type { Metadata } from "next";
+import { SITE, absoluteUrl } from "@/lib/site";
+
+type OpenGraph = NonNullable<Metadata["openGraph"]>;
+
+/**
+ * Full Open Graph block for a page. Next.js replaces (not merges) `openGraph` per page,
+ * so every page must repeat the image and site fields from the layout.
+ */
+export function pageOpenGraph(path: string, title: string, description: string): OpenGraph {
+  return {
+    type: "website",
+    url: absoluteUrl(path),
+    siteName: SITE.name,
+    locale: SITE.locale,
+    title,
+    description,
+    images: [{ url: SITE.ogImage, width: 1200, height: 630, alt: SITE.ogImageAlt }],
+  };
+}
