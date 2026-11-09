@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { SITE, absoluteUrl } from "@/lib/site";
 
+
 type OpenGraph = NonNullable<Metadata["openGraph"]>;
 
 /**
@@ -15,6 +16,6 @@ export function pageOpenGraph(path: string, title: string, description: string):
     locale: SITE.locale,
     title,
     description,
-    images: [{ url: SITE.ogImage, width: 1200, height: 630, alt: SITE.ogImageAlt }],
+    images: [{ url: absoluteUrl(SITE.ogImage), width: 1200, height: 630, alt: SITE.ogImageAlt }],
   };
 }

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useMemo, useRef, useState } from "react";
 import { GALLERY, GALLERY_CATEGORIES, type GalleryCategory } from "@/data/gallery";
+import { assetPath } from "@/lib/site";
 
 type Filter = "Tümü" | GalleryCategory;
 const FILTERS: Filter[] = ["Tümü", ...GALLERY_CATEGORIES];
@@ -72,7 +73,7 @@ export function GalleryGrid() {
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-night">
                 <Image
-                  src={item.src}
+                  src={assetPath(item.src)}
                   alt={item.alt}
                   fill
                   sizes="(min-width: 1280px) 33vw, (min-width: 640px) 50vw, 100vw"
@@ -129,7 +130,7 @@ export function GalleryGrid() {
             <div className="relative bg-ink">
               <Image
                 key={current.id}
-                src={current.src}
+                src={assetPath(current.src)}
                 alt={current.alt}
                 width={current.width}
                 height={current.height}

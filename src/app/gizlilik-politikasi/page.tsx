@@ -3,13 +3,13 @@ import Link from "next/link";
 import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { pageOpenGraph } from "@/lib/seo";
-import { SITE } from "@/lib/site";
+import { SITE, absoluteUrl } from "@/lib/site";
 import { extractMeta, extractToc, getPrivacyMarkdown, slugify, splitTitle } from "@/lib/privacy";
 
 export const metadata: Metadata = {
   title: "Gizlilik Politikası",
   description: `${SITE.name} (${SITE.nameTr}) gizlilik politikası: hangi veriler toplanmaz, ilerleme ve ayarlar nerede saklanır, nasıl silinir.`,
-  alternates: { canonical: "/gizlilik-politikasi" },
+  alternates: { canonical: absoluteUrl("/gizlilik-politikasi") },
   openGraph: pageOpenGraph(
     "/gizlilik-politikasi",
     `Gizlilik Politikası | ${SITE.name}`,

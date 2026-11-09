@@ -4,7 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { RevealProvider } from "@/components/reveal";
-import { SITE } from "@/lib/site";
+import { SITE, absoluteUrl } from "@/lib/site";
 
 const cinzel = Cinzel({
   subsets: ["latin", "latin-ext"],
@@ -47,13 +47,13 @@ export const metadata: Metadata = {
     locale: SITE.locale,
     title: `${SITE.name} | ${SITE.nameTr}`,
     description: SITE.tagline,
-    images: [{ url: SITE.ogImage, width: 1200, height: 630, alt: SITE.ogImageAlt }],
+    images: [{ url: absoluteUrl(SITE.ogImage), width: 1200, height: 630, alt: SITE.ogImageAlt }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${SITE.name} | ${SITE.nameTr}`,
     description: SITE.tagline,
-    images: [SITE.ogImage],
+    images: [absoluteUrl(SITE.ogImage)],
   },
   robots: {
     index: true,

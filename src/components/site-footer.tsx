@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { formatDateTr } from "@/lib/format";
-import { SITE } from "@/lib/site";
+import { SITE, assetPath } from "@/lib/site";
 
 const LINKS = [
   { href: "/oyun", label: "Oyun ve özellikler" },
@@ -16,7 +16,7 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr] lg:px-8">
         <div>
           <Image
-            src="/logo.png"
+            src={assetPath("/logo.png")}
             alt=""
             width={128}
             height={128}

@@ -27,3 +27,11 @@ export type NavItem = (typeof SITE.nav)[number];
 export function absoluteUrl(path: string): string {
   return `${SITE.url}${path}`;
 }
+
+/**
+ * Prefixes a /public path with the base path (e.g. /SealedKingdomSite on GitHub Pages).
+ * Needed for next/image in static export, where Next does not add the base path itself.
+ */
+export function assetPath(path: string): string {
+  return `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
+}

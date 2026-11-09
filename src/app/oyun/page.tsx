@@ -6,13 +6,13 @@ import { SectionHeading } from "@/components/section-heading";
 import { BOSSES, CONTROLS, FEATURES, PLATFORM_FACTS, REGIONS } from "@/data/game";
 import { galleryItemOrThrow } from "@/data/gallery";
 import { pageOpenGraph } from "@/lib/seo";
-import { SITE } from "@/lib/site";
+import { SITE, absoluteUrl, assetPath } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Oyun ve Özellikler",
   description:
     "Mühürlü Krallık’ın özellikleri: kılıç ve kalkan savaşı, düşman yapay zekâsı, dövmehane, yeniden üretilen zindanlar, hikâye, ses ve dokunmatik kontroller.",
-  alternates: { canonical: "/oyun" },
+  alternates: { canonical: absoluteUrl("/oyun") },
   openGraph: pageOpenGraph(
     "/oyun",
     `Oyun ve Özellikler | ${SITE.name}`,
@@ -144,7 +144,7 @@ export default function GamePage() {
                       >
                         <div className="relative h-20 w-16 shrink-0 overflow-hidden rounded-xl bg-night">
                           <Image
-                            src={boss.image}
+                            src={assetPath(boss.image)}
                             alt={`${boss.name}: ${boss.title}`}
                             fill
                             sizes="64px"

@@ -3,12 +3,12 @@ import Link from "next/link";
 import { GalleryGrid } from "@/components/gallery-grid";
 import { GALLERY } from "@/data/gallery";
 import { pageOpenGraph } from "@/lib/seo";
-import { SITE } from "@/lib/site";
+import { SITE, absoluteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Galeri",
   description: `${SITE.name} ekran görüntüleri: savaş, düşmanlar ve bosslar, hikâye, dövmehane ve arayüz. Oyunun atmosferini ve grafiklerini keşfedin.`,
-  alternates: { canonical: "/galeri" },
+  alternates: { canonical: absoluteUrl("/galeri") },
   openGraph: pageOpenGraph(
     "/galeri",
     `Galeri | ${SITE.name}`,

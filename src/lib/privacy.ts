@@ -1,14 +1,11 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
+import { PRIVACY_MARKDOWN } from "@/generated/privacy-policy";
 
 /**
- * Reads the privacy policy copied from The Sealed Kingdom repository (docs/gizlilik-politikasi.md).
- * Cached so the file is read once per build instead of on every request.
+ * The privacy policy copied from The Sealed Kingdom repository (docs/gizlilik-politikasi.md).
+ * It is bundled at build time by scripts/generate-content.mjs, so the site needs no file reads at runtime.
  */
 export async function getPrivacyMarkdown(): Promise<string> {
-  "use cache";
-  const file = path.join(process.cwd(), "content", "gizlilik-politikasi.md");
-  return readFile(file, "utf8");
+  return PRIVACY_MARKDOWN;
 }
 
 /** Turkish-aware URL slug, shared by headings and the table of contents so the anchors always match. */

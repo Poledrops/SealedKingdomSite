@@ -7,13 +7,13 @@ import { SectionHeading } from "@/components/section-heading";
 import { BOSSES, PILLARS, REGIONS, STATS } from "@/data/game";
 import { HOME_SHOWCASE, galleryItemOrThrow } from "@/data/gallery";
 import { pageOpenGraph } from "@/lib/seo";
-import { SITE, absoluteUrl } from "@/lib/site";
+import { SITE, absoluteUrl, assetPath } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: `${SITE.name} | ${SITE.nameTr}: Hikâye Odaklı Zindan RPG’si` },
   description:
     "Mühürlü Krallık: low-poly, izometrik ve dokunmatik kontrollü zindan RPG’si. Kılıç ve kalkan ritminde savaş, yeniden üretilen zindanlar, dövmehane ve 5 bölge, 10 boss.",
-  alternates: { canonical: "/" },
+  alternates: { canonical: absoluteUrl("/") },
   openGraph: pageOpenGraph("/", `${SITE.name} | ${SITE.nameTr}`, SITE.tagline),
 };
 
@@ -203,7 +203,7 @@ export default function HomePage() {
                 <article className="card-frame group flex h-full flex-col overflow-hidden rounded-2xl">
                   <div className="relative aspect-[4/5] overflow-hidden bg-night">
                     <Image
-                      src={boss.image}
+                      src={assetPath(boss.image)}
                       alt={`${boss.name}: ${boss.title}`}
                       fill
                       sizes="(min-width: 1280px) 20vw, (min-width: 768px) 33vw, 50vw"
@@ -261,7 +261,7 @@ export default function HomePage() {
         <div className="container-x">
           <div className="reveal relative isolate overflow-hidden rounded-[2rem] border border-gold/20 px-6 py-14 text-center sm:px-12 sm:py-20">
             <Image
-              src="/media/hero-ana-menu.webp"
+              src={assetPath("/media/hero-ana-menu.webp")}
               alt=""
               fill
               sizes="100vw"
@@ -297,7 +297,7 @@ function Hero() {
     >
       <div className="absolute inset-0 -z-20 md:left-auto md:w-[64%]">
         <Image
-          src="/media/hero-ana-menu.webp"
+          src={assetPath("/media/hero-ana-menu.webp")}
           alt={SITE.ogImageAlt}
           fill
           priority

@@ -26,6 +26,26 @@ npm run start      # üretim sunucusu
 npm run lint
 ```
 
+## GitHub Pages
+
+Canlı adres: https://poledrops.github.io/SealedKingdomSite/
+
+`main` dalına her push'ta `.github/workflows/pages.yml` çalışır: siteyi statik olarak derler (`out/`) ve GitHub Pages'e yayınlar. Depo ayarlarında **Settings → Pages → Source: GitHub Actions** seçili olmalıdır.
+
+Pages derlemesi üç şey değiştirir:
+
+- `GITHUB_PAGES=true` ile `output: "export"` açılır ve `basePath` `/SealedKingdomSite` olur (`next.config.ts`).
+- `NEXT_PUBLIC_SITE_URL` workflow tarafından Pages adresine ayarlanır.
+- Görseller optimize edilmeden sunulur (WebP dosyaları zaten optimize).
+
+Yerelde Pages çıktısını denemek için (PowerShell):
+
+```powershell
+$env:GITHUB_PAGES="true"; $env:GITHUB_REPOSITORY="Poledrops/SealedKingdomSite"; npm run build
+```
+
+Kendi alan adınıza geçerseniz `NEXT_PUBLIC_SITE_URL` değerini ve Pages'in özel alan adı ayarını güncelleyin; `basePath` otomatik olarak kaldırılır (`GITHUB_PAGES` ayarlanmadığında).
+
 ## Ortam değişkeni
 
 Canonical bağlantılar, Open Graph ve sitemap için gerçek alan adını tanımlayın:

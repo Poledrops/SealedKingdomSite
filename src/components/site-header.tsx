@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { SITE } from "@/lib/site";
+import { SITE, assetPath } from "@/lib/site";
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -17,7 +17,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link href="/" className="group flex items-center gap-3" aria-label={`${SITE.name} ana sayfa`}>
           <Image
-            src="/logo.png"
+            src={assetPath("/logo.png")}
             alt=""
             width={128}
             height={128}

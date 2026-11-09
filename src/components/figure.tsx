@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { GalleryItem } from "@/data/gallery";
+import { assetPath } from "@/lib/site";
 
 type FigureItem = Pick<GalleryItem, "src" | "width" | "height" | "alt" | "caption">;
 
@@ -27,7 +28,7 @@ export function Figure({
   return (
     <figure className={`media-frame group ${className}`} data-delay={delay}>
       <Image
-        src={item.src}
+        src={assetPath(item.src)}
         width={item.width}
         height={item.height}
         alt={item.alt}
