@@ -1,24 +1,19 @@
 # The Sealed Kingdom — Gizlilik Politikası
 
-**Son güncelleme:** 9 Kasım 2026
+**Son güncelleme:** 2 Aralık 2026
 **Geliştirici (veri sorumlusu):** Murat Akpınar
 **İletişim:** makpinar857@gmail.com
+**Paket adı:** com.cypnosgames.thesealedkingdom
 
 Bu Gizlilik Politikası, *The Sealed Kingdom* mobil uygulamasının ("Uygulama") verilerinizi nasıl ele aldığını açıklar.
 
 ## 1. Özet
 
-Uygulama kişisel verilerinizi **toplamaz** ve geliştiriciye ya da üçüncü taraflara **göndermez**. Oyun ilerlemeniz ve ayarlarınız yalnızca kendi cihazınızda, uygulamanın özel depolama alanında saklanır. Uygulama çevrimdışı çalışır.
+Oyun ilerlemeniz ve ayarlarınız cihazınızda saklanır. Oynanış çevrimdışı çalışır. Android sürümü bölüm geçişlerinde reklam göstermek için Google AdMob kullanır.
 
-## 2. Toplanmayan veriler
+## 2. Reklam verileri
 
-Uygulama aşağıdaki verileri toplamaz ve bunlara erişmez:
-
-- Ad, e-posta adresi, telefon numarası veya diğer kimlik bilgileri
-- Konum, kişi listesi, takvim, fotoğraf, kamera veya mikrofon verisi
-- Reklam kimliği, cihaz kimliği veya kullanım ve analitik verileri
-- Uygulama tarafından oluşturulan çökme veya performans raporları
-- Satın alma bilgileri (uygulamada gerçek parayla satın alma yoktur)
+Google Mobile Ads SDK, reklam gösterimi, ölçüm ve sahtecilik önleme için IP adresi, uygulama etkileşimleri, tanılama bilgileri ve cihaz ya da hesap tanımlayıcılarını işleyebilir. IP adresi yaklaşık konum tahmini için kullanılabilir. SDK verileri aktarım sırasında şifreler. Oyun hesap oluşturmayı veya kimlik bilgisi girmeyi gerektirmez.
 
 ## 3. Cihazınızda saklanan veriler
 
@@ -33,13 +28,11 @@ Bu veriler kişisel kimlik içermez ve yalnızca oyunun kendi işlevleri için k
 
 ## 4. Üçüncü taraflar
 
-Uygulamada üçüncü taraf reklam ağı, analitik, çökme raporlama veya sosyal medya kütüphanesi bulunmaz. Uygulama dış bağlantı açmaz ve üçüncü taraflarla veri paylaşmaz.
-
-Google Play ve Android işletim sistemi, kendi hizmetlerini ve cihaz ayarlarınızda yönettiğiniz tanılama tercihlerini kendi gizlilik politikalarına göre işletir. Bu verilere Uygulama erişmez.
+Google AdMob reklam hizmetini ve Google User Messaging Platform reklam gizliliği tercihlerini yönetir. Reklam verilerinin Google tarafından nasıl işlendiğini [Google’ın iş ortaklarına ilişkin gizlilik açıklamasından](https://policies.google.com/technologies/partner-sites?hl=tr) inceleyebilirsiniz. Gerektiğinde reklam gizliliği seçeneklerine oyun içi **Ayarlar** menüsünden erişebilirsiniz.
 
 ## 5. İnternet erişimi
 
-Uygulama İnternet izni istemez ve tüm oyun özellikleri çevrimdışı çalışır. Oyun verileri cihazınızdan dışarı çıkmaz.
+Android sürümü reklam ve reklam gizliliği hizmetleri için internet erişimi kullanır. Bağlantı veya hazır reklam yoksa seviye geçişi devam eder.
 
 ## 6. Saklama ve silme
 
@@ -59,7 +52,7 @@ Uygulama bilerek çocuklardan kişisel veri toplamaz. Uygulama bir hesap oluştu
 
 ## 9. Haklarınız
 
-Uygulama geliştiriciye kişisel veri aktarmadığı için, verilerinize erişim, bunları düzeltme ve silme işlemlerini Bölüm 6'daki yöntemlerle doğrudan kendiniz yapabilirsiniz. Bu politika kapsamında 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesinde ve Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) kapsamında sayılan haklar saklıdır. Talepleriniz için Bölüm 11'deki iletişim adresini kullanabilirsiniz.
+Yerel oyun kayıtlarını Bölüm 6’daki yöntemlerle silebilirsiniz. Reklam tercihlerinizi oyun içi Ayarlar menüsünden, reklam kimliğinizi Android gizlilik ayarlarından yönetebilirsiniz. Bu politika kapsamında 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesinde ve Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) kapsamında sayılan haklar saklıdır. Talepleriniz için Bölüm 11'deki iletişim adresini kullanabilirsiniz.
 
 ## 10. Politika değişiklikleri
 

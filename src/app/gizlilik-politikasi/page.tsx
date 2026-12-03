@@ -8,7 +8,7 @@ import { extractMeta, extractToc, getPrivacyMarkdown, slugify, splitTitle } from
 
 export const metadata: Metadata = {
   title: "Gizlilik Politikası",
-  description: `${SITE.name} (${SITE.nameTr}) gizlilik politikası: hangi veriler toplanmaz, ilerleme ve ayarlar nerede saklanır, nasıl silinir.`,
+  description: `${SITE.name} (${SITE.nameTr}) gizlilik politikası: AdMob reklam verileri, ilerleme ve ayarların nerede saklandığı, nasıl silineceği.`,
   alternates: { canonical: absoluteUrl("/gizlilik-politikasi") },
   openGraph: pageOpenGraph(
     "/gizlilik-politikasi",

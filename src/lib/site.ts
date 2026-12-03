@@ -13,7 +13,7 @@ export const SITE = {
   email: "makpinar857@gmail.com",
   ogImage: "/media/og-image.jpg",
   ogImageAlt: "Mühürlü Krallık ana menüsü: karanlık zindan koridorunda duran şövalye",
-  privacyUpdated: "2026-11-09",
+  privacyUpdated: "2026-12-02",
   nav: [
     { href: "/", label: "Ana Sayfa" },
     { href: "/oyun", label: "Oyun" },
