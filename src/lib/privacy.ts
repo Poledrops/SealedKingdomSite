@@ -1,11 +1,15 @@
 import { PRIVACY_MARKDOWN } from "@/generated/privacy-policy";
+import { PRIVACY_MARKDOWN_EN } from "@/generated/privacy-policy-en";
+
+export type PolicyLocale = "tr" | "en";
 
 /**
- * The privacy policy copied from The Sealed Kingdom repository (docs/gizlilik-politikasi.md).
- * It is bundled at build time by scripts/generate-content.mjs, so the site needs no file reads at runtime.
+ * The privacy policy in the requested language. The Turkish text is copied from The Sealed Kingdom
+ * repository (docs/gizlilik-politikasi.md); the English text lives in content/privacy-policy-en.md.
+ * Both are bundled at build time by scripts/generate-content.mjs, so the site needs no file reads at runtime.
  */
-export async function getPrivacyMarkdown(): Promise<string> {
-  return PRIVACY_MARKDOWN;
+export async function getPrivacyMarkdown(locale: PolicyLocale = "tr"): Promise<string> {
+  return locale === "en" ? PRIVACY_MARKDOWN_EN : PRIVACY_MARKDOWN;
 }
 
 /** Turkish-aware URL slug, shared by headings and the table of contents so the anchors always match. */

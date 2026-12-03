@@ -65,7 +65,8 @@ Tanımlanmazsa `http://localhost:3000` kullanılır. Örnek dosya: `.env.example
 | `src/data/game.ts` | Özellikler, kontroller, bölgeler, bosslar, platform bilgileri |
 | `src/data/gallery.ts` | Galeri öğeleri (dosya, boyut, alternatif metin, kategori) |
 | `src/lib/site.ts` | Site adı, URL, iletişim, gezinme |
-| `content/gizlilik-politikasi.md` | Gizlilik politikası metni |
+| `content/gizlilik-politikasi.md` | Gizlilik politikası metni (Türkçe) |
+| `content/privacy-policy-en.md` | Gizlilik politikası İngilizce çevirisi (`/privacy-policy`) |
 | `public/media/` | Oyundan alınmış WebP ekran görüntüleri ve Open Graph görseli |
 
 ## Gizlilik politikasını güncelleme
@@ -75,6 +76,8 @@ Politika kaynağı, oyun deposundaki `docs/gizlilik-politikasi.md` dosyasıdır.
 ```bash
 cp "<oyun deposu>/docs/gizlilik-politikasi.md" content/gizlilik-politikasi.md
 ```
+
+İngilizce metin (`content/privacy-policy-en.md`) Türkçe kaynaktan otomatik üretilmez; Türkçe metin değiştiğinde İngilizce dosyayı elle de güncelleyin. Her iki dosyanın `##` bölüm numaraları ve `**Etiket:** değer` satırları aynı kalmalıdır.
 
 Sayfa, başlık satırını, `**Etiket:** değer` satırlarını (güncelleme, veri sorumlusu, iletişim) ve `##` başlıklarından içindekiler tablosunu otomatik üretir.
 
